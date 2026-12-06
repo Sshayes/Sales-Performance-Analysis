@@ -23,6 +23,15 @@ An interactive Power BI dashboard designed to analyse sales performance, revenue
 - Sales Target Achievement
 - Interactive Date and Region Filters
 
+ ## Business Insights
+
+- Monitor overall sales and profitability.
+- Identify top-performing salespeople.
+- Compare regional sales performance.
+- Analyse monthly revenue trends.
+- Identify high-profit orders.
+- Track sales target achievement.
+
 ## Key Business Insights
 - Identifies the highest-performing salesperson.
 - Highlights the most profitable product categories.
