@@ -2,6 +2,9 @@
 
 ## Project Overview
 An interactive Power BI dashboard designed to analyse sales performance, revenue, profitability, salesperson performance and business targets.
+## Dashboard Preview
+
+![Sales Performance Dashboard](Sales_Dashboard.png)
 
 ## Tools Used
 - Microsoft Power BI
